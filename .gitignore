@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin/IDE
+*.iml
+/.idea/
+/.idea/
+
+# Local config
+local.properties
+
+# Android Studio captures / native builds
+captures/
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Logs, packaging
+*.log
+*.keystore
+*.jks
+
+# Optional: ignore gradle wrapper jar (if you prefer)
+# gradle/wrapper/gradle-wrapper.jar
+
+# Node / misc (if you add any node tooling later)
+node_modules/
+
+# Large model placeholders — don't ignore .tflite by default,
+# but check size and add to this file if you decide not to commit them.
+# *.tflite

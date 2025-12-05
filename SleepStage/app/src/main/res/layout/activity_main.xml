@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/button_load_csv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Load CSV File" />
+
+    <Button
+        android:id="@+id/button_share_txt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share Predictions"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/button_view_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Sleep Summary"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/loadingText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Please wait while your report is being generated..."
+        android:textSize="16sp"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"
+        android:gravity="center_horizontal"
+        android:textColor="@android:color/holo_blue_dark"/>
+
+    <ViewFlipper
+        android:id="@+id/imageSlideshow"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="8dp"
+        android:inAnimation="@android:anim/fade_in"
+        android:outAnimation="@android:anim/fade_out"
+        android:visibility="gone"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/text_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sleep stage predictions will appear here"
+            android:textSize="16sp"
+            android:padding="8dp" />
+    </ScrollView>
+</LinearLayout>

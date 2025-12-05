@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Optional: If you want to style your app more creatively -->
+    <color name="dreamSleep">#9C27B0</color>         <!-- Example: purple for REM -->
+    <color name="deepSleep">#3F51B5</color>          <!-- Example: blue for N3 -->
+    <color name="lightSleep">#03A9F4</color>         <!-- Example: light blue for N1/N2 -->
+    <color name="awake">#FF9800</color>              <!-- Example: orange for W -->
+    <color name="background">#FFFFFF</color>         <!-- Optional background -->
+    <color name="primaryText">#212121</color>        <!-- Optional text color -->
+    <color name="secondaryText">#757575</color>
+    <color name="black">#121212</color>            <!-- Optional secondary text -->
+</resources>
